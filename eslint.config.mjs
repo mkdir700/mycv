@@ -10,6 +10,9 @@ const compat = new FlatCompat({
 });
 
 const eslintConfig = [
+  {
+    ignores: ["config.ts", "config.example.ts"],
+  },
   ...compat.config({
     extends: [
       "next/core-web-vitals",

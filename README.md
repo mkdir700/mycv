@@ -3,6 +3,7 @@
 </a>
 <p align="center">
   <a href="#-features"><strong>Features</strong></a> ·
+  <a href="#-configuration-system"><strong>Configuration</strong></a> ·
   <a href="#-deployment"><strong>Deployment</strong></a> ·
   <a href="#-getting-started"><strong>Getting started</strong></a> ·
   <a href="#%EF%B8%8F-scripts-overview"><strong>Scripts overview</strong></a> ·
@@ -10,15 +11,28 @@
   <a href="#%EF%B8%8F-support"><strong>Support</strong></a>
 </p>
 
+> **🎯 Personal CV Website Template** - Fork this repository and customize your professional CV website in minutes using our simple configuration system!
+
 ## 🎉 Features
+
+### 🎯 CV-Specific Features
+- ⚙️ **Single-File Configuration** - Edit `config.ts` to customize your entire CV website
+- 📝 **Type-Safe Config** - TypeScript ensures your configuration is always valid
+- 🎨 **Easy Customization** - No code changes needed, just update your data
+- 🔄 **Hot Reload** - See changes instantly during development
+- 📱 **Fully Responsive** - Looks great on all devices
+- 🌓 **Dark Mode** - Built-in theme switcher
+- 🌍 **Multi-language** - i18n support out of the box
+- 🎭 **Professional Sections** - Skills, Experience, Projects, Blog, Contributions
+- 📄 **Resume Download** - Let visitors download your CV as PDF
+- 🔗 **Social Links** - GitHub, LinkedIn, Twitter, Email integration
+
+### 🛠️ Technical Features
 - 🚀 Next.js 15 (App router)
 - ⚛️ React 19
 - 📘 Typescript
 - 🎨 Tailwind CSS 4 - Class sorting, merging and linting
 - 🛠️ Shadcn/ui - Customizable UI components
-- 💵 Stripe - Payment handler
-- 🔒 Next-auth - Easy authentication library for Next.js (GitHub provider)
-- 🛡️ Drizzle - ORM for node.js
 - 🔍 Zod - Schema validation library
 - 🧪 Jest & React Testing Library - Configured for unit testing
 - 🎭 Playwright - Configured for e2e testing
@@ -33,8 +47,64 @@
 - ⚙️ T3-env - Manage your environment variables
 - 🗺️ Sitemap & robots.txt
 - 💯 Perfect Lighthouse score
-- 💾 Neon database
 - 🌐 I18n with next-intl
+
+## ⚙️ Configuration System
+
+This template features a **powerful configuration system** that lets you customize your entire CV website by editing a single file: `config.ts`
+
+### 📚 Documentation
+
+- **[Quick Start Guide](./QUICKSTART.md)** - Get your CV site running in 5 minutes
+- **[Configuration Guide](./CONFIGURATION.md)** - Detailed documentation of all options
+- **[Configuration System Overview](./README.CONFIG.md)** - Learn how the config system works
+
+### 🎯 Quick Configuration
+
+1. **Copy the example config:**
+   ```bash
+   cp config.example.ts config.ts
+   ```
+
+2. **Edit `config.ts` with your information:**
+   ```typescript
+   export const cvConfig: CVConfig = {
+     personal: {
+       name: "Your Name",
+       title: "Your Title",
+       bio: "Your bio...",
+       // ... more fields
+     },
+     skills: [ /* your skills */ ],
+     experiences: [ /* your work history */ ],
+     projects: [ /* your projects */ ],
+     // ... and more
+   }
+   ```
+
+3. **Run the dev server:**
+   ```bash
+   npm run dev
+   ```
+
+That's it! Your personalized CV website is ready. 🎉
+
+### 🎨 What You Can Configure
+
+- ✅ Personal information (name, title, bio, avatar)
+- ✅ Social links (GitHub, LinkedIn, Twitter, Email)
+- ✅ Skills with custom icons and colors
+- ✅ Work experience with achievements
+- ✅ Projects with live demos and source code links
+- ✅ Open source contributions
+- ✅ Blog articles
+- ✅ Theme colors and dark mode
+- ✅ SEO metadata
+- ✅ Feature toggles (show/hide sections)
+- ✅ Resume download button
+- ✅ Footer content
+
+See the [Configuration Guide](./CONFIGURATION.md) for all available options.
 
 ## 🚀 Deployment
 Easily deploy your Next.js app with <a href="https://vercel.com/">Vercel</a> by clicking the button below:
@@ -132,5 +202,3 @@ To contribute, please follow these steps:
 ## ❤️ Support
 
 If you liked the project, I will appreciate if you leave a star. 🌟😊
-
-Made by <a href="https://michalskolak.netlify.app/">Michał Skolak</a> 
